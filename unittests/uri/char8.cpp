@@ -1,5 +1,6 @@
 #if defined(URI_FUZZTEST) && URI_FUZZTEST
 #include <fuzztest/fuzztest.h>
+#include <gmock/gmock.h>
 
 #include <ostream>
 #include <string>
