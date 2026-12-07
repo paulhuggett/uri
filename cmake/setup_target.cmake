@@ -63,6 +63,8 @@ function (setup_target target)
     list (APPEND clang_warning_options $<$<BOOL:${CLANG_W_NO_CXX2A_COMPAT}>:-Wno-c++2a-compat>)
     check_cxx_compiler_flag (-Wno-unsafe-buffer-usage CLANG_W_UNSAFE_BUFFER_USAGE)
     list (APPEND clang_warning_options $<$<BOOL:${CLANG_W_UNSAFE_BUFFER_USAGE}>:-Wno-unsafe-buffer-usage>)
+    check_cxx_compiler_flag (-Wno-missing-include-dirs CLANG_W_NO_MISSING_INCLUDE_DIRS)
+    list (APPEND clang_warning_options $<$<BOOL:${CLANG_W_NO_MISSING_INCLUDE_DIRS}>:-Wno-missing-include-dirs>)
   endif ()
 
   if (URI_WERROR)
